@@ -1,2 +1,2 @@
 # UdeS-GIS805
-Structuration et analyse multidimensionnelle
+Structuration et analyse multidimensionnelle // Power BI
